@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+/media/
+/static/
+instance/
+.webassets-cache
+
+# Environment variables (CRITICAL!)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+.Thumbs.db
+
+# Docker volumes and cache
+.docker/
+docker-volumes/
+/volumes/          # If storing locally
+
+# Docker-specific
+.dockerignore
+docker-compose.override.yml
+
+# Virtual environments
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Testing
+.coverage
+.tox/
+htmlcov/
+
+# celery beat schedule file
+celerybeat-schedule
+
+# pytest
+.pytest_cache/
